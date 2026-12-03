@@ -55,7 +55,7 @@ main{
 }
 
 @keyframes hoverimg{
-    0%, 100%{
+    50%, 100%{
         transform: translateY(0);
     }
 
@@ -81,7 +81,8 @@ footer{
 }
 
 .footertext{
-    margin-left: 33%;
+    /* margin-left: 33%; */
+    text-align: center;
     margin-top: 2%;
     margin-bottom: 3%;
     font-size: 170%;
@@ -109,4 +110,42 @@ footer{
     border: solid rgb(107, 58, 24);
     box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.815);
     width: 40%;
+}
+
+#divheader{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(73, 41, 0) ;
+}
+
+header>div >a{
+    color: rgb(196, 129, 5);
+    text-decoration: none;
+    display: block;
+}
+
+header>div>a:hover{
+    text-decoration: underline;
+}
+
+.texttrajet{
+    text-align: center;
+}
+
+.imgtrajet{
+    border-radius: 10px;
+}
+
+figcaption{
+    /* float: inline-end; */
+    /* padding-right: 200px; */
+}
+figure{
+    margin-left: 700px;
+    padding-top: 100px;
+}
+
+.vide{
+    height: 200px;
 }
